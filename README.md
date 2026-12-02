@@ -1,3 +1,5 @@
+![Trust & Scale. Trust first, then scale.](assets/banner-trust-scale.png)
+
 # Israel Stratton — CRM & revenue systems specialist
 
 Remote, Australia · available now · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
