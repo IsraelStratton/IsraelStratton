@@ -8,12 +8,17 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 
 **Certifications:** Salesforce ×7 (Platform Administrator, Platform Administrator II, Platform App Builder, Platform Foundations, Business Analyst, Agentforce Sales Consultant, Agentforce Service Consultant) · Trailhead Double Star Ranger, 4 Flow superbadges · Agentforce trail and service agent build, 2026 · AI and automation training, 2026: n8n Academy N8N102 (certificate of completion), Make Academy AI Agent Builder badge, Claude Academy (three courses), Zapier Academy (five courses) · HubSpot Academy ×3 (Revenue Operations, Data Integrations, Salesforce Integration) · Certified Sugar Administration Specialist · DealHub Certified Admin · Seismic Certified Site Administrator
 
+**Trust first, then scale.**
+
+- **Trust:** I ask what could go wrong, a person approves every change, and everything can be checked and stopped.
+- **Scale:** I pick the tool that fits the job, use fixed rules where they will do, and use only as much AI as the job needs.
+
 ## Four things I've shipped
 
-- **Data that's right · SugarCRM → HubSpot migration (2026).** Led it end to end: scoped the data model, reconciled Accounts, Contacts, Deals and Quotes, then decommissioned Sugar. HubSpot deal values matched what was quoted, with zero data loss and no manual rework after cut-over.
-- **Quoting that's clean · Quote-to-cash and CPQ (DealHub, 2024–25).** Restructured the product catalogue and suite packaging, then designed and configured the CPQ implementation: quoting, validation and approval models, ACV/ARR/MRR logic.
-- **Quoting that's clean · Salesforce automation (2021–23).** Sole Salesforce admin across Sales and Service Cloud. Cut opportunity, quote and product creation from up to 30 minutes to under 2, with gross-profit reporting by user, territory and store.
-- **Automation people can trust · AI assistants in production (2025–26).** Built a portfolio of production assistants for the admin team (CRM admin, FAQ and knowledge base, document-template investigator, deal-value validators) and led an AI CPQ MVP on HubSpot + Make + Claude.
+- **Data that's right · SugarCRM → HubSpot migration (2026) · Trust.** Led it end to end: scoped the data model, reconciled Accounts, Contacts, Deals and Quotes, then decommissioned Sugar. HubSpot deal values matched what was quoted, with zero data loss and no manual rework after cut-over.
+- **Quoting that's clean · Quote-to-cash and CPQ (DealHub, 2024–25) · Scale.** Restructured the product catalogue and suite packaging, then designed and configured the CPQ implementation: quoting, validation and approval models, ACV/ARR/MRR logic.
+- **Quoting that's clean · Salesforce automation (2021–23) · Scale.** Sole Salesforce admin across Sales and Service Cloud. Cut opportunity, quote and product creation from up to 30 minutes to under 2, with gross-profit reporting by user, territory and store.
+- **Automation people can trust · AI assistants in production (2025–26) · Trust.** Built a portfolio of production assistants for the admin team (CRM admin, FAQ and knowledge base, document-template investigator, deal-value validators) and led an AI CPQ MVP on HubSpot + Make + Claude.
 
 ## See how I work: demos and code
 
