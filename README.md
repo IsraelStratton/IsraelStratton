@@ -45,14 +45,17 @@ I came to CRM and revenue systems from sixteen years of selling, which is why I 
 > "Israel brought strong expertise across CRM and business systems, including SugarCRM and HubSpot, and played an important role in improving workflows, automation and AI-enabled processes. He demonstrated an AI-first mindset."
 > — Jeremy Ramsay, IT Operations and Digital Automation Manager (Israel's manager), LinkedIn recommendation
 
-> "He knows SugarCRM inside out and is great at explaining it in plain terms."
-> — Sudipto Prodhan, Senior Software Engineer (same team), LinkedIn recommendation
+> "Israel is an exceptionally diligent and conscientious technology professional with a strong sense of ownership and responsibility … I witnessed substantial growth in his technical knowledge and capabilities throughout our time working together, driven largely by his own initiative … I would gladly welcome the opportunity to work alongside him again."
+> — Ray Brookes, Business Applications Manager (senior colleague and mentor), LinkedIn recommendation
 
 > "His ability to bring clarity and structure to complex CRM processes and systems is a real strength … a knowledgeable, dependable CRM and systems specialist who combines strong technical capability with an exceptional eye for detail."
 > — Cynthia Ong, Commercial Finance and FP&A Leader (same team), LinkedIn recommendation
 
 > "His extensive knowledge of CRM systems and technical expertise really stand out, particularly in designing workflows, translating business requirements across Sales, Finance and other functions … He's someone you can genuinely rely on to get things done."
 > — Iris Liu, Data Analyst & Engineer (worked with Israel across teams), LinkedIn recommendation
+
+> "He knows SugarCRM inside out and is great at explaining it in plain terms."
+> — Sudipto Prodhan, Senior Software Engineer (same team), LinkedIn recommendation
 
 > "He brought a wealth of CRM knowledge to the team and had a real talent for making things easier for others … One thing I particularly appreciated was his willingness to take ownership and see things through."
 > — Samyuktha Chitturi, Business Applications Specialist (same team), LinkedIn recommendation
