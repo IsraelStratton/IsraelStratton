@@ -2,7 +2,7 @@
 
 # Israel Stratton — CRM & revenue systems specialist
 
-Remote, Australia · available now · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [▶ Start here (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
 I own the systems a revenue team runs on, CRM, CPQ and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
 
@@ -28,6 +28,18 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
   Clay → n8n → HubSpot with seven data-quality rules, a quarantine table and 49 automated tests. 25 rows in: 12 loaded clean, 3 loaded with a flag, 10 quarantined; second run 15 updated, 0 created.
 - **How I'd run AI safely inside revenue and IT operations** · [one-pager](https://claude.ai/artifact/CTHqayQ3FbHJYvRvBKMH6v)
 - **What I bring from day one** · [the full write-up](https://israelstratton.notion.site/What-I-bring-from-day-one-the-full-write-up-40e7ffb041d781479a89e2c1a43308b7)
+
+## The series: How I build AI into revenue systems
+
+1. [Start here: the whole system](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)
+2. [Data rules before any AI](https://israel-stratton.dubb.com/v/voM1sb) (7:02)
+3. [Picking the right tool: one job in n8n, Make and Zapier](https://israel-stratton.dubb.com/v/MiOBgI) (7:11)
+4. [AI drafts, a person approves](https://israel-stratton.dubb.com/v/iePxE2) (4:56)
+5. [Ask the Pipeline: a read-only MCP tool over the run log](https://israel-stratton.dubb.com/v/hHRq1T) (6:16) · [the short cut](https://israel-stratton.dubb.com/v/lmXk7e) (1:21)
+6. [The CRM's own agent explains a routing decision](https://israel-stratton.dubb.com/v/C78vUP) (6:47)
+7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)
+
+Also: [Sales & RevOps business case: ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)
 
 ## Career at a glance
 
