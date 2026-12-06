@@ -2,7 +2,7 @@
 
 # Israel Stratton — CRM & revenue systems specialist
 
-Remote, Australia · available now · [▶ Start here (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [▶ Lead routing demo (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
 I own the systems a revenue team runs on, CRM, CPQ and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
 
@@ -31,7 +31,18 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 
 ## The series: How I build AI into revenue systems
 
-1. [Start here: the whole system](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)
+**Start here.** Pick the video that matches what you want to see. If you're not sure, watch 1: it shows one build from start to finish.
+
+- One lead, from enquiry to CRM: rules first, then AI, then a person: **1**
+- Bad data stopped before it reaches the CRM or any AI: **2**
+- Choosing between n8n, Make and Zapier for one job: **3**
+- A person approving AI's work before it goes out: **4**
+- Giving AI only the access it needs: **5**, or its 1-minute short cut
+- An AI agent inside Salesforce explaining why a company went to its team: **6**
+- Change requests in, a fair plan out: **7**
+- Planning sales for a business before choosing any software: the business case below
+
+1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)
 2. [Data rules before any AI](https://israel-stratton.dubb.com/v/voM1sb) (7:02)
 3. [Picking the right tool: one job in n8n, Make and Zapier](https://israel-stratton.dubb.com/v/MiOBgI) (7:11)
 4. [AI drafts, a person approves](https://israel-stratton.dubb.com/v/iePxE2) (4:56)
