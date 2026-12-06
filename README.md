@@ -31,26 +31,25 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 
 ## The series: How I build AI into revenue systems
 
-**Start here.** Pick the video that matches what you want to see. If you're not sure, watch 1: it shows one build from start to finish.
+**Start here.** Not sure where to begin? Watch 1 first: it shows one build from start to finish.
 
-- One lead, from enquiry to CRM: rules first, then AI, then a person: **1**
-- Bad data stopped before it reaches the CRM or any AI: **2**
-- Choosing between n8n, Make and Zapier for one job: **3**
-- A person approving AI's work before it goes out: **4**
-- Giving AI only the access it needs: **5**, or its 1-minute short cut
-- An AI agent inside Salesforce explaining why a company went to its team: **6**
-- Change requests in, a fair plan out: **7**
-- Planning sales for a business before choosing any software: the business case below
+1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)\
+   One lead, from enquiry to CRM: rules check it, AI proposes a team, a person approves.
+2. [Data rules before any AI](https://israel-stratton.dubb.com/v/voM1sb) (7:02)\
+   Seven rules stop bad data before it reaches the CRM or any AI.
+3. [Picking the right tool: one job in n8n, Make and Zapier](https://israel-stratton.dubb.com/v/MiOBgI) (7:11)\
+   The same small sales job built in all three, then compared.
+4. [AI drafts, a person approves](https://israel-stratton.dubb.com/v/iePxE2) (4:56)\
+   AI writes a note for the lead's owner; a person approves it before it is sent.
+5. [Ask the Pipeline: a read-only MCP tool over the run log](https://israel-stratton.dubb.com/v/hHRq1T) (6:16) · [the short cut](https://israel-stratton.dubb.com/v/lmXk7e) (1:21)\
+   Giving AI only the access it needs: it can only read, through a few fixed questions.
+6. [The CRM's own agent explains a routing decision](https://israel-stratton.dubb.com/v/C78vUP) (6:47)\
+   An AI agent inside Salesforce explains why a company went to its team, and can change nothing.
+7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)\
+   A team's change requests sorted into lanes, and the week's hours shared out fairly.
 
-1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)
-2. [Data rules before any AI](https://israel-stratton.dubb.com/v/voM1sb) (7:02)
-3. [Picking the right tool: one job in n8n, Make and Zapier](https://israel-stratton.dubb.com/v/MiOBgI) (7:11)
-4. [AI drafts, a person approves](https://israel-stratton.dubb.com/v/iePxE2) (4:56)
-5. [Ask the Pipeline: a read-only MCP tool over the run log](https://israel-stratton.dubb.com/v/hHRq1T) (6:16) · [the short cut](https://israel-stratton.dubb.com/v/lmXk7e) (1:21)
-6. [The CRM's own agent explains a routing decision](https://israel-stratton.dubb.com/v/C78vUP) (6:47)
-7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)
-
-Also: [Sales & RevOps business case: ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)
+Also: [Sales & RevOps business case: ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
+Planning sales for a business before choosing any software.
 
 ## Career at a glance
 
