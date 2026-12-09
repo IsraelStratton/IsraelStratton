@@ -22,7 +22,7 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 
 ## See how I work: demos and code
 
-- **CRM Admin Process Library — 36 runbook skills** · [demo (3:30)](https://israel-stratton.dubb.com/v/jmCUqj) · [browse the library](https://israelstratton.notion.site/CRM-Admin-Process-Library-40e7ffb041d781918d36d0fecdb204e4)\
+- **CRM Admin Process Library — 36 runbook skills** · [CRM admin runbook skills (3:14)](https://israel-stratton.dubb.com/v/o7Nxf4) · [browse the library](https://israelstratton.notion.site/CRM-Admin-Process-Library-40e7ffb041d781918d36d0fecdb204e4)\
   36 CRM admin runbook skills, one per admin process: access, configuration, automations, data, integrations, CPQ, forecasting, reporting, service and licensing. Each has an ordered checklist, decision points, an approval step before every change, rollback and a comms plan, with the AI-assisted steps marked. Works on any CRM once a few blanks are filled in. Tested against instructions planted in records, tickets and logs: the runs treated them as evidence, never orders, and held every change for a person's yes.
 - **GTM data-quality pipeline** · [repo](https://github.com/IsraelStratton/gtm-enrichment-quality-pipeline) · [video: Data rules before any AI (7:02)](https://israel-stratton.dubb.com/v/voM1sb)\
   Clay → n8n → HubSpot with seven data-quality rules, a quarantine table and 49 automated tests. 25 rows in: 12 loaded clean, 3 loaded with a flag, 10 quarantined; second run 15 updated, 0 created.
@@ -47,6 +47,8 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
    An AI agent inside Salesforce explains why a company went to its team, and can change nothing.
 7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)\
    A team's change requests sorted into lanes, and the week's hours shared out fairly.
+8. [CRM admin runbook skills: the same steps on any CRM](https://israel-stratton.dubb.com/v/o7Nxf4) (3:14)\
+   36 written runbooks for routine CRM admin jobs, run as skills in Claude, with a person approving every change.
 
 Also: [Sales & RevOps business case: ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
 Planning sales for a business before choosing any software.
