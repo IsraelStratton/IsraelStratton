@@ -47,11 +47,16 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
    An AI agent inside Salesforce explains why a company went to its team, and can change nothing.
 7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)\
    A team's change requests sorted into lanes, and the week's hours shared out fairly.
-8. [CRM admin runbook skills: the same steps on any CRM](https://israel-stratton.dubb.com/v/o7Nxf4) (3:14)\
-   36 written runbooks for routine CRM admin jobs, run as skills in Claude, with a person approving every change.
 
 Also: [Sales & RevOps business case: ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
 Planning sales for a business before choosing any software.
+
+## CRM Configuration
+
+**CRM admin**
+
+1. [CRM admin runbook skills: the same steps on any CRM](https://israel-stratton.dubb.com/v/o7Nxf4) (3:14)\
+   36 written runbooks for routine CRM admin jobs, run as skills in Claude, with a person approving every change.
 
 ## Career at a glance
 
