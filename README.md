@@ -60,6 +60,8 @@ Planning sales for a business before choosing any software.
 
 **Conversation Capture to CRM**
 
+- [Conversation Capture to CRM: the whole path](https://israel-stratton.dubb.com/v/l3Vleh) (3:46)\
+  The map of the series: how a conversation becomes CRM records and a deal ready for review, with no admin step in the rep's path.
 - [Deal: from a meeting to a deal ready for review](https://israel-stratton.dubb.com/v/v5ZIlV) (6:52)\
   From sales conversations to a deal ready for review. AI did the typing, and the rep made every decision.
 
