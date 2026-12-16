@@ -58,6 +58,11 @@ Planning sales for a business before choosing any software.
 1. [CRM admin runbook skills: the same steps on any CRM](https://israel-stratton.dubb.com/v/o7Nxf4) (3:14)\
    36 written runbooks for routine CRM admin jobs, run as skills in Claude, with a person approving every change.
 
+**Conversation Capture to CRM**
+
+- [Deal: from a meeting to a deal ready for review](https://israel-stratton.dubb.com/v/v5ZIlV) (6:52)\
+  From sales conversations to a deal ready for review. AI did the typing, and the rep made every decision.
+
 ## Career at a glance
 
 - **2023–2026 · CRM Specialist, Revenue Operations** · workforce-management SaaS, remote. Seated in IT Operations: CRM ownership (HubSpot Super Admin, SugarCRM, DealHub CPQ, Seismic) plus Okta/SSO, SharePoint, Zoom and Confluence administration.
