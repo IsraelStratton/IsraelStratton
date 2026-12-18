@@ -62,6 +62,8 @@ Planning sales for a business before choosing any software.
 
 - [Conversation Capture to CRM: the whole path](https://israel-stratton.dubb.com/v/l3Vleh) (3:46)\
   The map of the series: how a conversation becomes CRM records and a deal ready for review, with no admin step in the rep's path.
+- [Sort: by who and what](https://israel-stratton.dubb.com/v/xTBR0F) (7:07)\
+  Where each capture goes, by who spoke and what it was about, and asking the captures a question.
 - [Write: one yes, and the records exist](https://israel-stratton.dubb.com/v/zcXgOk) (6:52)\
   One approval in the rep's own chat writes linked CRM records: the company, the contacts, the meetings and the calls, each named with a link the rep can open.
 - [Deal: from a meeting to a deal ready for review](https://israel-stratton.dubb.com/v/v5ZIlV) (6:52)\
