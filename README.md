@@ -70,6 +70,8 @@ Planning sales for a business before choosing any software.
   One approval in the rep's own chat writes linked CRM records: the company, the contacts, the meetings and the calls, each named with a link the rep can open.
 - [Deal: from a meeting to a deal ready for review](https://israel-stratton.dubb.com/v/v5ZIlV) (6:52)\
   From sales conversations to a deal ready for review. AI did the typing, and the rep made every decision.
+- [Prompt: the right reminder at the right time](https://israel-stratton.dubb.com/v/lXMauj) (5:24)\
+  The system speaks first: a reminder that reaches the rep at the right time, and what set it off.
 
 ## Career at a glance
 
