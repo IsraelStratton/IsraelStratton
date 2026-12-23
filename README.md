@@ -72,6 +72,8 @@ Planning sales for a business before choosing any software.
   From sales conversations to a deal ready for review. AI did the typing, and the rep made every decision.
 - [Prompt: the right reminder at the right time](https://israel-stratton.dubb.com/v/lXMauj) (5:24)\
   The system speaks first: a reminder that reaches the rep at the right time, and what set it off.
+- [See: reading the page you're on, and Slack](https://israel-stratton.dubb.com/v/N7IRov) (9:28)\
+  A second way in: what is on a page, with listed pages, a confirm, a block list, and a tick that lets a read-only AI chat read a kept page.
 
 ## Career at a glance
 
