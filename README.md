@@ -63,8 +63,11 @@ Planning sales for a business before choosing any software.
 **Start here.** [Start to finish: one conversation, one order](https://israel-stratton.dubb.com/v/wamzdb) (6:40)\
 One user's run, start to finish: a recorded conversation becomes an order in the CRM and a draft note to dispatch, shown as the user sees it.
 
-- [Conversation Capture to CRM: the whole path](https://israel-stratton.dubb.com/v/l3Vleh) (3:46)\
-  The map of the series: how a conversation becomes CRM records and a deal ready for review, with no admin step in the rep's path.
+**Or the design in brief.** [Conversation Capture to CRM: the whole path](https://israel-stratton.dubb.com/v/l3Vleh) (3:46)\
+The same path as a map: seven stops, and the points where a person decides.
+
+**Then, stop by stop:**
+
 - [Capture: record it, and name who said it](https://israel-stratton.dubb.com/v/V8BltH) (6:54)\
   A conversation becomes a named, consented transcript: record it, the file lands, and a review names who said what.
 - [Sort: by who and what](https://israel-stratton.dubb.com/v/xTBR0F) (7:07)\
