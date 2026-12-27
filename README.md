@@ -29,7 +29,9 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 - **How I'd run AI safely inside revenue and IT operations** · [one-pager](https://claude.ai/artifact/CTHqayQ3FbHJYvRvBKMH6v)
 - **What I bring from day one** · [the full write-up](https://israelstratton.notion.site/What-I-bring-from-day-one-the-full-write-up-40e7ffb041d781479a89e2c1a43308b7)
 
-## The series: How I build AI into revenue systems
+## AI & Automation
+
+**How I build AI into revenue systems**
 
 **Start here.** Not sure where to begin? Watch 1 first: it shows one build from start to finish.
 
@@ -50,6 +52,17 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 
 Also: [Sales & RevOps business case - Ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
 Planning sales for a business before choosing any software.
+
+**How I build apps with AI**
+
+Designed and directed by me, built with Claude, on made-up data.
+
+1. [The App Factory: from a business problem to a working app](https://israel-stratton.dubb.com/v/OjJh1E) (7:53)\
+   The system I use to turn an employer's business problem into a working app: its eight steps, its tools, and who or what checks each step.
+2. [Deal Desk: a discount approval app with roles, rules and an audit trail](https://israel-stratton.dubb.com/v/bj621s) (7:07)\
+   What each role sees and does, how fixed rules send each discount down its own path, AI that only drafts points to check, and the record each request leaves.
+3. [Deal Desk in HubSpot: ask for approval on the deal, get the answer back there](https://israel-stratton.dubb.com/v/CJcEdl) (5:18)\
+   An example of the app working beside a CRM: a rep asks for a discount approval from the deal in HubSpot, and the answer comes back to the deal.
 
 ## CRM Configuration
 
