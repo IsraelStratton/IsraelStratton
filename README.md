@@ -4,7 +4,7 @@
 
 **[CRM administration](https://israel-stratton.dubb.com/v/o7Nxf4) · [revenue systems](https://israel-stratton.dubb.com/v/XzUjwh) · [business systems](https://israel-stratton.dubb.com/v/7pSXMP) · [automation and AI](https://israel-stratton.dubb.com/v/iePxE2) · [apps built with AI](https://israel-stratton.dubb.com/v/bj621s) · [sales and RevOps](https://israel-stratton.dubb.com/v/GIqyBn)**
 
-Remote, Australia · available now · [▶ Lead routing demo (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [▶ Lead routing demo (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
 I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
 
