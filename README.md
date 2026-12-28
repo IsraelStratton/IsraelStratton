@@ -43,7 +43,7 @@ I own the systems a business runs on, and the integrations between them, so the 
 
 **How I build AI into revenue systems**
 
-**Not sure where to begin?** Watch 1 first: it shows one build from start to finish.
+**Start here.** Not sure where to begin? Watch 1 first: it shows one build from start to finish.
 
 1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)\
    One lead, from enquiry to CRM: rules check it, AI proposes a team, a person approves.
