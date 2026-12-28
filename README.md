@@ -27,11 +27,9 @@ I own the systems a business runs on, and the integrations between them, so the 
 - **Start to finish: one conversation, one order** · [watch (6:40)](https://israel-stratton.dubb.com/v/wamzdb)\
   One user's run, start to finish: a recorded conversation becomes an order in the CRM and a draft note to dispatch, shown as the user sees it.
 - **Deal Desk: a discount approval app** · [watch (7:07)](https://israel-stratton.dubb.com/v/bj621s)\
-  What each role sees and does, how fixed rules send each discount down its own path, AI that only drafts points to check, and the record each request leaves. Designed and directed by me, built with Claude, on made-up data.
+  What each role sees and does, how fixed rules send each discount down its own path, AI that only drafts points to check, and the record each request leaves.
 - **CRM Admin Process Library — 36 runbook skills** · [CRM admin runbook skills (3:14)](https://israel-stratton.dubb.com/v/o7Nxf4) · [browse the library](https://israelstratton.notion.site/CRM-Admin-Process-Library-40e7ffb041d781918d36d0fecdb204e4)\
   36 CRM admin runbook skills, one per admin process: access, configuration, automations, data, integrations, CPQ, forecasting, reporting, service and licensing. Each has an ordered checklist, decision points, an approval step before every change, rollback and a comms plan, with the AI-assisted steps marked. Works on any CRM once a few blanks are filled in. Tested against instructions planted in records, tickets and logs: the runs treated them as evidence, never orders, and held every change for a person's yes.
-- **GTM data-quality pipeline** · [repo](https://github.com/IsraelStratton/gtm-enrichment-quality-pipeline) · [video: Data rules before any AI (7:02)](https://israel-stratton.dubb.com/v/voM1sb)\
-  Clay → n8n → HubSpot with seven data-quality rules, a quarantine table and 49 automated tests. 25 rows in: 12 loaded clean, 3 loaded with a flag, 10 quarantined; second run 15 updated, 0 created.
 - **How I'd run AI safely inside revenue and IT operations** · [one-pager](https://claude.ai/artifact/CTHqayQ3FbHJYvRvBKMH6v)
 - **What I bring from day one** · [the full write-up](https://israelstratton.notion.site/What-I-bring-from-day-one-the-full-write-up-40e7ffb041d781479a89e2c1a43308b7)
 
@@ -44,7 +42,8 @@ I own the systems a business runs on, and the integrations between them, so the 
 1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)\
    One lead, from enquiry to CRM: rules check it, AI proposes a team, a person approves.
 2. [Data rules before any AI](https://israel-stratton.dubb.com/v/voM1sb) (7:02)\
-   Seven rules stop bad data before it reaches the CRM or any AI.
+   Seven rules stop bad data before it reaches the CRM or any AI.\
+   **25 rows in · 12 loaded clean · 3 loaded with a flag · 10 quarantined · second run 15 updated, 0 created · 49 tests pass on every push** · [open the repo](https://github.com/IsraelStratton/gtm-enrichment-quality-pipeline)
 3. [Picking the right tool: one job in n8n, Make and Zapier](https://israel-stratton.dubb.com/v/MiOBgI) (7:11)\
    The same small sales job built in all three, then compared.
 4. [AI drafts, a person approves — the Zapier approval explainer](https://israel-stratton.dubb.com/v/iePxE2) (4:56)\
