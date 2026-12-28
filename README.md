@@ -50,9 +50,6 @@ I own the systems a revenue team runs on, CRM, CPQ and the integrations between 
 7. [Change Desk: requests in, a fair plan out](https://israel-stratton.dubb.com/v/7pSXMP) (10:24)\
    A team's change requests sorted into lanes, and the week's hours shared out fairly.
 
-Also: [Sales & RevOps business case - Ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
-Planning sales for a business before choosing any software.
-
 **How I build apps with AI**
 
 Designed and directed by me, built with Claude, on made-up data.
@@ -95,6 +92,11 @@ The same path as a map: seven stops, and the points where a person decides.
   A second way in: what is on a page, with listed pages, a confirm, a block list, and a tick that lets a read-only AI chat read a kept page.
 - [Trust: what each safeguard costs, and what would lift it](https://israel-stratton.dubb.com/v/V7PeXa) (5:42)\
   What each safeguard costs in function today, and the software feature that would lift it.
+
+## Business cases
+
+- [Sales & RevOps business case - Ranked customer list](https://israel-stratton.dubb.com/v/GIqyBn) (10:28)\
+  Planning sales for a business before choosing any software.
 
 ## Career at a glance
 
