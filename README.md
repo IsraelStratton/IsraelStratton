@@ -24,6 +24,10 @@ I own the systems a business runs on, and the integrations between them, so the 
 
 ## See how I work: demos and code
 
+- **Start to finish: one conversation, one order** · [watch (6:40)](https://israel-stratton.dubb.com/v/wamzdb)\
+  One user's run, start to finish: a recorded conversation becomes an order in the CRM and a draft note to dispatch, shown as the user sees it.
+- **Deal Desk: a discount approval app** · [watch (7:07)](https://israel-stratton.dubb.com/v/bj621s)\
+  What each role sees and does, how fixed rules send each discount down its own path, AI that only drafts points to check, and the record each request leaves. Designed and directed by me, built with Claude, on made-up data.
 - **CRM Admin Process Library — 36 runbook skills** · [CRM admin runbook skills (3:14)](https://israel-stratton.dubb.com/v/o7Nxf4) · [browse the library](https://israelstratton.notion.site/CRM-Admin-Process-Library-40e7ffb041d781918d36d0fecdb204e4)\
   36 CRM admin runbook skills, one per admin process: access, configuration, automations, data, integrations, CPQ, forecasting, reporting, service and licensing. Each has an ordered checklist, decision points, an approval step before every change, rollback and a comms plan, with the AI-assisted steps marked. Works on any CRM once a few blanks are filled in. Tested against instructions planted in records, tickets and logs: the runs treated them as evidence, never orders, and held every change for a person's yes.
 - **GTM data-quality pipeline** · [repo](https://github.com/IsraelStratton/gtm-enrichment-quality-pipeline) · [video: Data rules before any AI (7:02)](https://israel-stratton.dubb.com/v/voM1sb)\
