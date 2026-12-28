@@ -4,7 +4,7 @@
 
 **[CRM administration](https://israel-stratton.dubb.com/v/o7Nxf4) · [revenue systems](https://israel-stratton.dubb.com/v/XzUjwh) · [business systems](https://israel-stratton.dubb.com/v/7pSXMP) · [automation and AI](https://israel-stratton.dubb.com/v/iePxE2) · [apps built with AI](https://israel-stratton.dubb.com/v/bj621s) · [sales and RevOps](https://israel-stratton.dubb.com/v/GIqyBn)**
 
-Remote, Australia · available now · [▶ Lead routing demo (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [▶ Start here: what I do, and how I work (3:48)](https://israel-stratton.dubb.com/v/DmGNML) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
 I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
 
@@ -37,7 +37,7 @@ I own the systems a business runs on, and the integrations between them, so the 
 
 **How I build AI into revenue systems**
 
-**Start here.** Not sure where to begin? Watch 1 first: it shows one build from start to finish.
+**Not sure where to begin?** Watch 1 first: it shows one build from start to finish.
 
 1. [AI lead routing, end to end](https://israel-stratton.dubb.com/v/XzUjwh) (7:17)\
    One lead, from enquiry to CRM: rules check it, AI proposes a team, a person approves.
@@ -75,7 +75,7 @@ Designed and directed by me, built with Claude, on made-up data.
 
 **Conversation Capture to CRM**
 
-**Start here.** [Start to finish: one conversation, one order](https://israel-stratton.dubb.com/v/wamzdb) (6:40)\
+**First, the whole run.** [Start to finish: one conversation, one order](https://israel-stratton.dubb.com/v/wamzdb) (6:40)\
 One user's run, start to finish: a recorded conversation becomes an order in the CRM and a draft note to dispatch, shown as the user sees it.
 
 **Or the design in brief.** [Conversation Capture to CRM: the whole path](https://israel-stratton.dubb.com/v/l3Vleh) (3:46)\
