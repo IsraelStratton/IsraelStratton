@@ -4,9 +4,15 @@
 
 **[CRM administration](https://israel-stratton.dubb.com/v/o7Nxf4) · [revenue systems](https://israel-stratton.dubb.com/v/XzUjwh) · [business systems](https://israel-stratton.dubb.com/v/7pSXMP) · [automation and AI](https://israel-stratton.dubb.com/v/iePxE2) · [apps built with AI](https://israel-stratton.dubb.com/v/bj621s) · [sales and RevOps](https://israel-stratton.dubb.com/v/GIqyBn)**
 
-Remote, Australia · available now · [▶ Start here: what I do, and how I work (3:48)](https://israel-stratton.dubb.com/v/DmGNML) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
-I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
+I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust.
+
+### Start here
+
+<p align="left"><a href="https://israel-stratton.dubb.com/v/DmGNML"><img src="assets/tile-VID-024-start-here.png" width="560" alt="Start here: what I do, and how I work (3:48)"></a></p>
+
+▶ [Watch first: what I do, and how I work (3:48)](https://israel-stratton.dubb.com/v/DmGNML)
 
 **Certifications:** Salesforce ×7 (Platform Administrator, Platform Administrator II, Platform App Builder, Platform Foundations, Business Analyst, Agentforce Sales Consultant, Agentforce Service Consultant) · Trailhead Double Star Ranger, 4 Flow superbadges · Agentforce trail and service agent build, 2026 · AI, automation and app-building training, 2026: Claude Academy (nine course badges), Zapier Academy (five certificates), n8n Academy N8N102 (certificate of completion), Make Academy AI Agent Builder badge, Google Learn Accessibility badge · HubSpot Academy ×3 (Revenue Operations, Data Integrations, Salesforce Integration) · Certified Sugar Administration Specialist · DealHub Certified Admin · Seismic Certified Site Administrator
 
