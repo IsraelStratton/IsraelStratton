@@ -1,10 +1,10 @@
 # Israel Stratton — AI-ready pack
 
-Version 1.3 (published) · 28/12/2026
+Version 1.4 (published) · 29/12/2026
 
 ## About this file
 
-- **What it is:** Israel Stratton's public portfolio in one plain-text file: his CV, his LinkedIn headline and About, the text of his portfolio page, and the full script of each of his 22 published explainer videos (about 2.4 hours of video, 25,201 words of script).
+- **What it is:** Israel Stratton's public portfolio in one plain-text file: his CV, his LinkedIn headline and About, the text of his portfolio page, and the full script of each of his 23 published explainer videos (about 2.5 hours of video, 25,885 words of script).
 - **How to use it:** load it into your own AI tool and ask questions. For example: "Which videos show Salesforce or HubSpot?", "Where does a person approve before anything changes?", or "How does he decide whether a step needs AI?"
 - **What the videos are:** builds he designed and directed, built with Claude, run on demo data. They show method and design. They do not show any past employer's systems or data.
 - **Where the facts about his experience come from:** the CV and LinkedIn sections. The scripts describe the builds.
@@ -190,9 +190,14 @@ I'm open to remote, permanent individual-contributor roles in CRM and revenue sy
 
 **[CRM administration](https://israel-stratton.dubb.com/v/o7Nxf4) · [revenue systems](https://israel-stratton.dubb.com/v/XzUjwh) · [business systems](https://israel-stratton.dubb.com/v/7pSXMP) · [automation and AI](https://israel-stratton.dubb.com/v/iePxE2) · [apps built with AI](https://israel-stratton.dubb.com/v/bj621s) · [sales and RevOps](https://israel-stratton.dubb.com/v/GIqyBn)**
 
-Remote, Australia · available now · [▶ Lead routing demo (7:17)](https://israel-stratton.dubb.com/v/XzUjwh) · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
+Remote, Australia · available now · [Portfolio hub](https://israelstratton.notion.site/Israel-Stratton-4087ffb041d781848c03fb9b55eaeb29) · [AI-ready pack](https://github.com/IsraelStratton/IsraelStratton/blob/main/assets/Israel-Stratton-AI-ready-pack.md) (one file to load into your own AI tool) · [LinkedIn](https://www.linkedin.com/in/israel-stratton/) · israelstratton@gmail.com
 
-I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust. Nearly six years of full-time CRM administration across Salesforce, HubSpot, SugarCRM and DealHub CPQ, and two years part-time before that, after sixteen in sales, so I build around how selling actually works. I use AI to do it faster, with a person approving every change, and I arrive with 36 CRM admin runbook skills, ready to run on any CRM from day one.
+I own the systems a business runs on, and the integrations between them, so the data is right, quoting is clean and the automation is something people can trust.
+
+### Start here
+
+
+▶ [Watch first: what I do, and how I work (3:48)](https://israel-stratton.dubb.com/v/DmGNML)
 
 **Certifications:** Salesforce ×7 (Platform Administrator, Platform Administrator II, Platform App Builder, Platform Foundations, Business Analyst, Agentforce Sales Consultant, Agentforce Service Consultant) · Trailhead Double Star Ranger, 4 Flow superbadges · Agentforce trail and service agent build, 2026 · AI, automation and app-building training, 2026: Claude Academy (nine course badges), Zapier Academy (five certificates), n8n Academy N8N102 (certificate of completion), Make Academy AI Agent Builder badge, Google Learn Accessibility badge · HubSpot Academy ×3 (Revenue Operations, Data Integrations, Salesforce Integration) · Certified Sugar Administration Specialist · DealHub Certified Admin · Seismic Certified Site Administrator
 
@@ -270,6 +275,10 @@ References available on request.
 
 ## Index
 
+**Start here**
+
+- Start here: what I do, and how I work (3:48): https://israel-stratton.dubb.com/v/DmGNML
+
 **AI & Automation: How I build AI into revenue systems**
 
 - AI lead routing, end to end (7:17): https://israel-stratton.dubb.com/v/XzUjwh
@@ -306,6 +315,33 @@ References available on request.
 **Business cases**
 
 - Sales & RevOps business case - Ranked customer list (10:28): https://israel-stratton.dubb.com/v/GIqyBn
+
+## Start here
+
+
+### Start here: what I do, and how I work
+
+Length 3:48 · Watch: https://israel-stratton.dubb.com/v/DmGNML
+
+Script, as narrated:
+
+Trust first, then scale.
+I'm Israel Stratton. I own the systems a business runs on, and the integrations between them. So the data is right, and the automation is something people can trust.
+My work covers six areas. CRM administration. Revenue systems. Business systems. Automation and AI. Apps built with AI. And sales and RevOps.
+I've run CRM and quoting platforms in my last two roles, after 16 years in sales. Salesforce, HubSpot and SugarCRM, with DealHub for quoting.
+Here are working examples from each area, one at a time.
+First, CRM administration. Routine admin jobs, like adding a user, should run the same way every time. So I designed 36 runbooks: the written steps for each job, on any CRM. Claude follows the steps, and a person approves every change. A CRM is only as good as what goes into it. So in a second build, a sales conversation becomes linked records in HubSpot. It replaces setting up several records by hand. The rep says yes once, and nothing is overwritten.
+Second, revenue systems. A sales team can only trust its CRM if the data going in is clean. So I created a set of data rules. Seven fixed rules check every company record before it reaches the CRM. A bad record is held back, with the reason. A clean one is added once, and never copied.
+Third, business systems. The team that runs a company's systems gets more requests for changes than it has hours. Change Desk sorts each request into one of four lanes, like urgent or fixed date. Then it shares out the week's hours, so every lane gets its turn.
+Fourth, automation and AI. Every new enquiry has to reach the right sales team fast. So I created an AI lead routing system. Fixed rules check each enquiry first. Then AI proposes a team, and a person approves before the CRM is changed. In a second build, a manager wants to ask the system a plain question, without a report being built. So I created Ask the Pipeline. The manager types a question, and AI answers from the system's own log. It can read, and change nothing.
+Fifth, apps built with AI. In many teams, a discount approval is a chain of emails. I created an app named Deal Desk. It is an app for that one job. Fixed rules pick who approves, and every step leaves a record nobody can change. Behind it is the App Factory, my process for building an app. Its eight steps take a business problem to a working app.
+Sixth, sales and RevOps. A sales team can't reach every customer, so it needs to know who comes first. I created a business case named the Ranked Customer List. It scores each customer in a workbook, and puts them all in one order. The value: the whole team works one list, in one order.
+And how I work: on every build, I ask the same six questions. Three are for trust. What could go wrong on purpose. Where a person decides. Whether it can be checked later, and stopped. Three are for scale. Which tool fits the job. Whether a step needs AI at all. How much AI the job needs.
+The same way of working fits any system a team has to trust.
+My page holds the proof: each build in full, my CV, and what colleagues say. The videos sit in three groups: AI and Automation, CRM Configuration, and Business cases. These three videos are a good place to start. Start to finish: one conversation, one order. Deal Desk: a discount approval app. And the CRM admin runbook skills. Additionally, there are more videos to understand further how I work. You can also download my CV there. There is also an AI-ready pack. Load it into your own AI tool, and ask it about my work. You'll find the page linked from my LinkedIn, or reach out direct for a link.
+Trust first, then scale.
+I post each new build on LinkedIn. Follow me there, or connect if you'd like to talk.
+
 
 ## AI & Automation: How I build AI into revenue systems
 
@@ -1204,4 +1240,4 @@ I post each new build on LinkedIn. Follow me there, or connect if you'd like to 
 
 ---
 
-End of the AI-ready pack, version 1.3, 28/12/2026.
+End of the AI-ready pack, version 1.4, 29/12/2026.
